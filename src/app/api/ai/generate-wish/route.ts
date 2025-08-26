@@ -32,7 +32,7 @@ export async function POST(req: NextRequest) {
     const timeout = setTimeout(() => controller.abort(), 10000);
 
     const userPrompt = `
-你是一個電商代購平台助手。請用繁體中文為以下許願資料估算合理的期望價格（整數，新台幣區間內）並產生一段精煉描述（2-4 句），只輸出 JSON，格式如下：
+你是一個電商代購平台助手。請用繁體中文為以下許願資料估算合理的期望價格（整數，新台幣區間內）並產生一段對商品介紹的精煉描述，包含尺寸規格等（2-4 句），只輸出 JSON，格式如下：
 {"expectedPrice": 整數, "description": "文字"}
 
 資料：
